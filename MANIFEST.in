@@ -1,0 +1,15 @@
+# 包含数据文件
+include data/district.json
+
+# 包含README和许可证文件（如果有）
+include README.md
+# include LICENSE
+
+# 递归包含所有子目录中的__init__.py文件
+recursive-include *.py
+
+# 包含所有核心和工具模块中的Python文件
+recursive-include core *.py
+recursive-include utils *.py
+recursive-include data *.py *.json
+recursive-include tests *.py
